@@ -1,6 +1,6 @@
 # MovieCore.com
 
-A web application built with PHP and a relational database that allows users to browse movies and manage accounts with secure authentication. !!! The folder MovieCore include README.TXT (tead this before launch)
+A web application built with PHP and a relational database that allows users to browse movies and manage accounts with secure authentication. !!! The folder MovieCore include README.TXT (read this before launch)
 ## 🛠️ Technologies Used
 * **Backend:** PHP
 * **Database:** MySQL / SQL
