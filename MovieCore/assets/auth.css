@@ -1,0 +1,321 @@
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+    font-family:'Inter',sans-serif;
+
+    min-height:100vh;
+
+    background:
+        linear-gradient(
+            rgba(10,10,20,.82),
+            rgba(10,10,20,.9)
+        ),
+        url("./images/interstellar.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+
+    color:white;
+}
+
+/* BACK GLOW */
+
+body::before{
+    content:"";
+
+    position:absolute;
+
+    width:700px;
+    height:700px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(124,108,241,.25),
+            transparent 70%
+        );
+
+    top:-200px;
+    right:-150px;
+
+    z-index:0;
+}
+
+/* CONTAINER */
+
+.auth-container{
+    position:relative;
+    z-index:2;
+
+    width:100%;
+    max-width:1200px;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+
+    overflow:hidden;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.4);
+}
+
+/* LEFT SIDE */
+
+.auth-left{
+    padding:70px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.auth-logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    margin-bottom:40px;
+}
+
+.logo-circle{
+    width:48px;
+    height:48px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #7c6cf1,
+            #4da8ff
+        );
+
+    font-weight:600;
+}
+
+.auth-logo span{
+    font-size:1.2rem;
+    font-weight:300;
+}
+
+/* TEXT */
+
+.auth-left h1{
+    font-size:4rem;
+    font-weight:200;
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+}
+
+.auth-left p{
+    color:rgba(255,255,255,.72);
+
+    line-height:1.8;
+
+    max-width:480px;
+}
+
+/* RIGHT */
+
+.auth-right{
+    background:rgba(255,255,255,.03);
+
+    padding:70px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* CARD */
+
+.auth-card{
+    width:100%;
+    max-width:420px;
+}
+
+/* TITLE */
+
+.auth-title{
+    font-size:2rem;
+    font-weight:300;
+
+    margin-bottom:12px;
+}
+
+.auth-subtitle{
+    color:rgba(255,255,255,.65);
+
+    margin-bottom:35px;
+}
+
+/* FORM */
+
+.auth-form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* INPUTS */
+
+.auth-form input{
+    width:100%;
+
+    padding:18px 22px;
+
+    border:none;
+    outline:none;
+
+    border-radius:16px;
+
+    background:rgba(255,255,255,.06);
+
+    color:white;
+
+    font-size:1rem;
+
+    border:1px solid transparent;
+
+    transition:.3s;
+}
+
+.auth-form input:focus{
+    border-color:#7c6cf1;
+
+    box-shadow:
+        0 0 20px rgba(124,108,241,.25);
+}
+
+/* BUTTON */
+
+.auth-btn{
+    margin-top:10px;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:16px;
+
+    cursor:pointer;
+
+    font-size:1rem;
+    font-weight:500;
+
+    color:white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #7c6cf1,
+            #4da8ff
+        );
+
+    transition:.3s;
+}
+
+.auth-btn:hover{
+    transform:translateY(-3px);
+}
+
+/* LINKS */
+
+.auth-links{
+    margin-top:25px;
+
+    text-align:center;
+
+    color:rgba(255,255,255,.7);
+}
+
+.auth-links a{
+    color:#8ebdff;
+
+    text-decoration:none;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .auth-container{
+        grid-template-columns:1fr;
+    }
+
+    .auth-left{
+        display:none;
+    }
+
+    .auth-right{
+        padding:40px;
+    }
+}
+/* FLASH MESSAGE */
+
+.flash-message{
+    position:absolute;
+
+    top:30px;
+
+    padding:15px 25px;
+
+    border-radius:14px;
+
+    background:
+        rgba(124,108,241,.18);
+
+    backdrop-filter:blur(10px);
+
+    border:
+        1px solid rgba(255,255,255,.08);
+
+    z-index:50;
+}
+/* BACK HOME */
+
+.back-home{
+    display:inline-block;
+
+    margin-top:25px;
+
+    color:rgba(255,255,255,.7);
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+.back-home:hover{
+    color:#8ebdff;
+
+    transform:translateX(-4px);
+} 
