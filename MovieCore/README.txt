@@ -40,11 +40,11 @@ Przed uruchomieniem otworz plik config/db.php i uzupelnij dane:
 URUCHOMIENIE
 ================================================================
 
-  1. Skopiuj folder MOVIE_PROJECT do katalogu: C:/xampp/htdocs/
+  1. Skopiuj folder MovieCore do katalogu: C:/xampp/htdocs/
   2. Uruchom XAMPP — Apache i MySQL musza byc aktywne (zielone)
   3. Skonfiguruj plik config/db.php (patrz wyzej)
   4. Zaimportuj baze danych movie.sql przez phpMyAdmin
-  5. Otworz przegladarke i wejdz na: http://localhost/MOVIE_PROJECT/index.php
+  5. Otworz przegladarke i wejdz na: http://localhost/MovieCore/index.php
 
 ================================================================
 STRUKTURA PROJEKTU
